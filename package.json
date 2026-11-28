@@ -1,0 +1,10 @@
+{
+  "name": "second-home-shelter",
+  "version": "1.0.0",
+  "author": "Jay Ray",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev":"concurrently -k \"node --env-file-if-exists=.env --watch server/index.js\" \"vite\"","build":"vite build","start":"node --env-file-if-exists=.env server/index.js","seed":"node --env-file-if-exists=.env server/seed.js"},
+  "dependencies":{"express":"^5.1.0","mongodb":"^6.17.0","react":"^19.1.0","react-dom":"^19.1.0"},
+  "devDependencies":{"concurrently":"^9.1.2","vite":"^6.3.5"}
+}
